@@ -1,0 +1,4 @@
+/visa-wizard /:splat 301
+/wizard / 301
+/visas /#all-visas 301
+/visa-types /#all-visas 301

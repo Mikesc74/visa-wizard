@@ -1,0 +1,480 @@
+{
+  "meta": {
+    "year": 2026,
+    "smmlv_cop": 1750905,
+    "trm_estimate_cop_per_usd": 4000,
+    "updated": "2026-05-26",
+    "source": "Cancilleria Resolucion 5477 de 2022 and subsequent updates. Income thresholds refresh each January with the new SMMLV.",
+    "disclaimer": "General guidance only. Not legal advice. Always verify current thresholds and fees at cancilleria.gov.co before applying."
+  },
+  "visas": {
+    "pip5": {
+      "id": "pip5",
+      "code": "PIP-5",
+      "class": "PIP",
+      "name": "Tourist Entry (PIP-5)",
+      "short": "Tourist (PIP-5)",
+      "summary": "Most Western passport holders enter Colombia visa-free for up to 90 days per entry, with a 180-day annual cap. One extension of 90 more days is available at Migracion Colombia.",
+      "duration": "90 days per entry, 180 days max per calendar year",
+      "extendable": true,
+      "extension_days": 90,
+      "extension_fee_cop_range": [130000, 145000],
+      "builds_to_r": false,
+      "best_for": "Visitors staying under 6 months total in a calendar year.",
+      "income_required": false,
+      "documents": [
+        "Valid passport (6+ months remaining)",
+        "Return or onward ticket (often requested)",
+        "Proof of accommodation (sometimes requested)"
+      ],
+      "fees": {
+        "entry_usd": 0,
+        "extension_cop_range": [130000, 145000]
+      },
+      "after_approval": null,
+      "common_mistakes": [
+        "Believing 'visa runs' reset the 180-day annual cap (they don't, it's calendar-based)",
+        "Trying to extend past 180 days when you should be applying for a V or M visa instead"
+      ],
+      "next_visa_options": ["v-nomad", "m-rentista", "m-pensionado"],
+      "url": "/pip5/"
+    },
+    "v-nomad": {
+      "id": "v-nomad",
+      "code": "V (Nomada Digital)",
+      "class": "V",
+      "name": "Digital Nomad Visa",
+      "short": "V Digital Nomad",
+      "summary": "For remote workers employed by a foreign company or freelancers with foreign clients. Up to 2 years. Does NOT build to residency.",
+      "duration": "Up to 2 years (not renewable as a Nomad visa)",
+      "builds_to_r": false,
+      "best_for": "Remote employees of a foreign company, or contractors with foreign clients, planning to stay 1 to 2 years.",
+      "income_required": true,
+      "income_floor_smmlv": 3,
+      "income_floor_cop": 5252715,
+      "income_floor_usd": 1310,
+      "income_period": "monthly",
+      "accepted_income_sources": [
+        "Salary from a foreign employer (W-2 / T4 type)",
+        "Freelance income from foreign clients"
+      ],
+      "excluded_income_sources": [
+        "Income from a Colombian employer",
+        "Pension income (use M Pensionado)"
+      ],
+      "documents": [
+        "Passport (6+ months remaining)",
+        "Recent passport-style photo (4x5cm, white background)",
+        "6 months of bank statements showing income at or above the threshold",
+        "Employer letter OR foreign client contracts",
+        "Motivation letter explaining your work and plans in Colombia",
+        "Travel health insurance covering all of Colombia for the visa duration"
+      ],
+      "fees": {
+        "study_usd": 54,
+        "issuance_usd": 177
+      },
+      "processing_time": "10 to 30 business days",
+      "after_approval": {
+        "register_within_days": 15,
+        "cedula_required": true,
+        "cedula_cost_cop_range": [220000, 235000]
+      },
+      "common_mistakes": [
+        "Choosing Nomad over Rentista when planning to stay more than 2 years (Nomad is a dead-end)",
+        "Photographing documents instead of scanning them",
+        "Missing the 15-day window to register after arrival"
+      ],
+      "renewal": "Not renewable as Nomad. After 2 years, you must leave or upgrade to an M visa.",
+      "path_to_r": "Not a path. To build toward R you need to switch to an M visa (Rentista is the typical move).",
+      "url": "/v-nomad/"
+    },
+    "v-student": {
+      "id": "v-student",
+      "code": "V (Estudiante)",
+      "class": "V",
+      "name": "Student Visa",
+      "short": "V Student",
+      "summary": "For foreigners enrolled in a registered Colombian educational institution. Duration matches program length.",
+      "duration": "Matches program length, typically up to 2 years per issue",
+      "builds_to_r": false,
+      "best_for": "Students attending a Colombian university, accredited language school, or vocational program.",
+      "income_required": false,
+      "documents": [
+        "Passport (6+ months remaining)",
+        "Passport-style photo (4x5cm white background)",
+        "Acceptance letter from the Colombian institution, in the format Cancilleria accepts",
+        "Proof of ability to cover tuition and living costs",
+        "Travel health insurance"
+      ],
+      "fees": {
+        "study_usd": 54,
+        "issuance_usd": 195
+      },
+      "processing_time": "10 to 30 business days",
+      "after_approval": {
+        "register_within_days": 15,
+        "cedula_required": true,
+        "cedula_cost_cop_range": [220000, 235000]
+      },
+      "medellin_friendly_schools": [
+        "EAFIT Centro de Idiomas",
+        "Nueva Lengua",
+        "UPB International Programs"
+      ],
+      "common_mistakes": [
+        "Acceptance letters in the wrong format · the school must use Cancilleria's specific wording",
+        "Not enrolling in a registered institution (informal Spanish classes don't qualify)"
+      ],
+      "path_to_r": "Time on a Student V does not directly build to R. After graduation, you typically transition to another visa class (Work M, Rentista M, etc.)",
+      "url": "/v-student/"
+    },
+    "v-medical": {
+      "id": "v-medical",
+      "code": "V (Tratamiento Medico)",
+      "class": "V",
+      "name": "Medical Treatment Visa",
+      "short": "V Medical Treatment",
+      "summary": "For patients coming to Colombia for surgery, long-term care, dental work, or recovery. Often used for plastic surgery in Medellin.",
+      "duration": "Matches treatment plan, up to 2 years",
+      "builds_to_r": false,
+      "best_for": "Patients receiving treatment at a Colombian hospital that has issued a letter for them.",
+      "income_required": false,
+      "documents": [
+        "Passport (6+ months remaining)",
+        "Passport-style photo (4x5cm white background)",
+        "Letter from the Colombian hospital or clinic specifying the treatment and expected duration",
+        "Proof of ability to cover treatment and stay",
+        "Travel health insurance"
+      ],
+      "fees": {
+        "study_usd": 54,
+        "issuance_usd": 195
+      },
+      "processing_time": "10 to 30 business days",
+      "common_mistakes": [
+        "Hospital letter that doesn't specify treatment type or duration",
+        "Applying for tourism visa instead when the stay is longer than 90 days"
+      ],
+      "path_to_r": "Not a path to R. Treatment-completion means returning home or switching to another visa class.",
+      "url": "/v-medical/"
+    },
+    "v-business": {
+      "id": "v-business",
+      "code": "V (Negocios)",
+      "class": "V",
+      "name": "Business / Commercial Visa",
+      "short": "V Business",
+      "summary": "For short-term commercial activities, trade fairs, or contract negotiations. Multiple-entry, up to 2 years.",
+      "duration": "Up to 2 years, multiple entry",
+      "builds_to_r": false,
+      "best_for": "Consultants on short assignments, deal teams, trade-fair attendees, short-term commercial activity.",
+      "income_required": false,
+      "documents": [
+        "Passport (6+ months remaining)",
+        "Passport-style photo (4x5cm white background)",
+        "Letter from the Colombian counterparty or trade-fair organizer",
+        "Proof of business purpose and ability to cover stay"
+      ],
+      "fees": {
+        "study_usd": 54,
+        "issuance_usd": 195
+      },
+      "processing_time": "10 to 30 business days",
+      "path_to_r": "Not a path to R.",
+      "url": "/v-business/"
+    },
+    "m-pensionado": {
+      "id": "m-pensionado",
+      "code": "M (Pensionado)",
+      "class": "M",
+      "name": "Retiree / Pensionado Visa",
+      "short": "M Pensionado",
+      "summary": "The straightforward path for people with a foreign government pension, military pension, or social security. Builds to R after 5 years.",
+      "duration": "3 years, renewable",
+      "builds_to_r": true,
+      "years_to_r": 5,
+      "best_for": "Retirees with at least 3x SMMLV in monthly pension income from a government source.",
+      "income_required": true,
+      "income_floor_smmlv": 3,
+      "income_floor_cop": 5252715,
+      "income_floor_usd": 1310,
+      "income_period": "monthly",
+      "accepted_income_sources": [
+        "Government pension (any country)",
+        "Military pension",
+        "Social Security (US, Canada CPP, UK State Pension, etc.)"
+      ],
+      "excluded_income_sources": [
+        "Private 401(k) or IRA withdrawals (use M Rentista)",
+        "Annuity income from private accounts (use M Rentista)"
+      ],
+      "documents": [
+        "Passport (6+ months remaining)",
+        "Passport-style photo (4x5cm white background)",
+        "Apostilled pension letter (from government agency) translated into Spanish by a registered Colombian official translator",
+        "3 to 6 months of bank statements showing the pension deposits",
+        "Travel health insurance (until EPS coverage is set up)"
+      ],
+      "fees": {
+        "study_usd": 54,
+        "issuance_usd": 230
+      },
+      "processing_time": "10 to 30 business days",
+      "after_approval": {
+        "register_within_days": 15,
+        "cedula_required": true,
+        "cedula_cost_cop_range": [220000, 235000],
+        "eps_eligible": true,
+        "eps_typical_monthly_usd_range": [90, 200]
+      },
+      "dependents": "Spouse and children under 25 in school ride on the main visa with no additional income requirement.",
+      "common_mistakes": [
+        "Pension letters not apostilled or not translated by a registered official translator",
+        "Confusing private retirement income with government pension (private = Rentista)",
+        "Missing the 15-day cedula registration window"
+      ],
+      "path_to_r": "After 5 years on M Pensionado, apply for R. Time on M is cumulative across renewals.",
+      "url": "/m-pensionado/"
+    },
+    "m-rentista": {
+      "id": "m-rentista",
+      "code": "M (Rentista)",
+      "class": "M",
+      "name": "Rentista Visa",
+      "short": "M Rentista",
+      "summary": "The most common long-term visa for working-age foreigners with passive or self-employed income. Builds to R after 5 years.",
+      "duration": "3 years, renewable",
+      "builds_to_r": true,
+      "years_to_r": 5,
+      "best_for": "Foreigners with stable passive income (rentals, dividends, royalties) or freelancers with foreign clients earning at least 10x SMMLV monthly.",
+      "income_required": true,
+      "income_floor_smmlv": 10,
+      "income_floor_cop": 17509050,
+      "income_floor_usd": 4380,
+      "income_period": "monthly",
+      "accepted_income_sources": [
+        "Rental income from real estate",
+        "Dividend income",
+        "Royalties",
+        "Freelance income from foreign clients (contractor-structured)",
+        "Annuity / private retirement income"
+      ],
+      "excluded_income_sources": [
+        "Salary from a Colombian employer (use M Work)",
+        "Direct employment (W-2 / T4) from a foreign company (better fit: V Nomad)"
+      ],
+      "documents": [
+        "Passport (6+ months remaining)",
+        "Passport-style photo (4x5cm white background)",
+        "6 months of bank statements showing the income at or above the threshold",
+        "CPA letter signed by a licensed Colombian contador publico OR a licensed foreign accountant with their license number and apostille",
+        "Supporting contracts: lease agreements, dividend statements, client agreements",
+        "Travel health insurance"
+      ],
+      "fees": {
+        "study_usd": 54,
+        "issuance_usd": 290
+      },
+      "processing_time": "10 to 30 business days",
+      "after_approval": {
+        "register_within_days": 15,
+        "cedula_required": true,
+        "cedula_cost_cop_range": [220000, 235000]
+      },
+      "dependents": "Spouse and children under 25 in school ride on the main visa with no additional income requirement.",
+      "common_mistakes": [
+        "CPA letter from a non-Colombian accountant without a license number and apostille",
+        "Trying to use direct employment income as Rentista (it's not, that's V Nomad)",
+        "Bank statements showing income BELOW the threshold for any month in the 6-month window"
+      ],
+      "path_to_r": "After 5 years on M Rentista, apply for R. Time on M is cumulative across renewals.",
+      "url": "/m-rentista/"
+    },
+    "m-investor": {
+      "id": "m-investor",
+      "code": "M (Inversionista)",
+      "class": "M",
+      "name": "Real-estate Investor Visa",
+      "short": "M Investor",
+      "summary": "Purchase a Colombian property worth at least 350x SMMLV (about USD 153,000). A 650x SMMLV property (about USD 285,000) skips you straight to R.",
+      "duration": "3 years, renewable. A 650x SMMLV purchase qualifies directly for R.",
+      "builds_to_r": true,
+      "years_to_r": 5,
+      "skip_to_r_smmlv": 650,
+      "skip_to_r_cop": 1138088250,
+      "skip_to_r_usd": 285000,
+      "best_for": "Foreigners buying property in Colombia at or above the threshold. Most applicants buy in Envigado, Sabaneta, or Laureles to hit the floor without overspending for El Poblado.",
+      "income_required": false,
+      "investment_floor_smmlv": 350,
+      "investment_floor_cop": 612816750,
+      "investment_floor_usd": 153000,
+      "documents": [
+        "Passport (6+ months remaining)",
+        "Passport-style photo (4x5cm white background)",
+        "Property purchase deed (escritura publica)",
+        "Form 4 registration with Banco de la Republica confirming the foreign investment",
+        "Property valuation matching or exceeding the threshold"
+      ],
+      "fees": {
+        "study_usd": 54,
+        "issuance_usd": 290
+      },
+      "processing_time": "10 to 30 business days",
+      "after_approval": {
+        "register_within_days": 15,
+        "cedula_required": true,
+        "cedula_cost_cop_range": [220000, 235000]
+      },
+      "common_mistakes": [
+        "Forgetting to register the purchase with Banco de la Republica via Form 4 before applying",
+        "Property valuation BELOW the threshold once the COP/USD rate moves (USD figure shifts with TRM)",
+        "Selling the property before the visa term ends (the investment must remain registered)"
+      ],
+      "path_to_r": "After 5 years on M Investor, apply for R. If you purchased at 650x SMMLV or more, you qualify for R directly.",
+      "url": "/m-investor/"
+    },
+    "m-partner": {
+      "id": "m-partner",
+      "code": "M (Pareja / Conyuge)",
+      "class": "M",
+      "name": "Colombian Partner or Spouse Visa",
+      "short": "M Partner",
+      "summary": "The shortest path for anyone married to or in a serious partnership with a Colombian. Builds to R in 2 years instead of 5.",
+      "duration": "3 years, renewable",
+      "builds_to_r": true,
+      "years_to_r": 2,
+      "best_for": "Foreigners married to a Colombian or in a registered civil partnership (union marital de hecho) with a Colombian.",
+      "income_required": false,
+      "documents": [
+        "Passport (6+ months remaining)",
+        "Passport-style photo (4x5cm white background)",
+        "Marriage certificate (apostilled and translated if issued outside Colombia) OR notarized union marital de hecho declaration with 2 years of cohabitation evidence",
+        "Colombian partner's cedula de ciudadania",
+        "Proof of the relationship (joint accounts, photos, lease, etc.)"
+      ],
+      "fees": {
+        "study_usd": 54,
+        "issuance_usd": 230
+      },
+      "processing_time": "10 to 30 business days",
+      "after_approval": {
+        "register_within_days": 15,
+        "cedula_required": true,
+        "cedula_cost_cop_range": [220000, 235000]
+      },
+      "common_mistakes": [
+        "Union marital de hecho declarations without the required 2 years of cohabitation evidence",
+        "Marriage certificates issued abroad without apostille and official Spanish translation"
+      ],
+      "path_to_r": "After 2 years on M Partner (vs 5 for other M categories). After R, 2 more years to naturalize as Colombian.",
+      "url": "/m-partner/"
+    },
+    "m-work": {
+      "id": "m-work",
+      "code": "M (Trabajo)",
+      "class": "M",
+      "name": "Work Visa",
+      "short": "M Work",
+      "summary": "Requires an employment contract with a registered Colombian company. The employer handles much of the filing.",
+      "duration": "Up to 3 years, tied to the specific employer",
+      "builds_to_r": true,
+      "years_to_r": 5,
+      "best_for": "Foreigners hired by a Colombian company that is registered with Cancilleria as a visa-sponsoring employer.",
+      "income_required": false,
+      "documents": [
+        "Passport (6+ months remaining)",
+        "Passport-style photo (4x5cm white background)",
+        "Employment contract with the Colombian company",
+        "Company registration documents (Camara de Comercio cert, RUT, etc.)",
+        "Proof the employer is registered with Cancilleria as a sponsoring employer",
+        "Professional credentials apostilled and translated if relevant to the role"
+      ],
+      "fees": {
+        "study_usd": 54,
+        "issuance_usd": 290
+      },
+      "processing_time": "10 to 30 business days",
+      "after_approval": {
+        "register_within_days": 15,
+        "cedula_required": true,
+        "cedula_cost_cop_range": [220000, 235000]
+      },
+      "common_mistakes": [
+        "Companies not registered with Cancilleria as visa-sponsoring (they have to set this up)",
+        "Changing employers without applying for a new visa (the visa is tied to the specific job)"
+      ],
+      "path_to_r": "After 5 years on M Work, apply for R. Time across multiple M Work visas is cumulative.",
+      "url": "/m-work/"
+    },
+    "m-parent": {
+      "id": "m-parent",
+      "code": "M (Padre/Madre de Nacional Colombiano)",
+      "class": "M",
+      "name": "Parent of a Colombian Visa",
+      "short": "M Parent",
+      "summary": "For foreigners who are parents of a Colombian citizen (typically a child born in Colombia). Builds to R in 2 years.",
+      "duration": "3 years, renewable",
+      "builds_to_r": true,
+      "years_to_r": 2,
+      "best_for": "Mixed-nationality couples where the child was born in Colombia, and similar situations.",
+      "income_required": false,
+      "documents": [
+        "Passport (6+ months remaining)",
+        "Passport-style photo (4x5cm white background)",
+        "Child's Colombian birth certificate (registro civil)",
+        "Notarized paternity / maternity declaration",
+        "Other supporting docs as requested"
+      ],
+      "fees": {
+        "study_usd": 54,
+        "issuance_usd": 230
+      },
+      "processing_time": "10 to 30 business days",
+      "after_approval": {
+        "register_within_days": 15,
+        "cedula_required": true,
+        "cedula_cost_cop_range": [220000, 235000]
+      },
+      "path_to_r": "After 2 years on M Parent (vs 5 for other M categories).",
+      "url": "/m-parent/"
+    },
+    "r-resident": {
+      "id": "r-resident",
+      "code": "R (Residente)",
+      "class": "R",
+      "name": "Resident Visa",
+      "short": "R Resident",
+      "summary": "Indefinite Colombian residency. Renewable every 5 years. Required step before naturalization.",
+      "duration": "Indefinite, renewable every 5 years",
+      "builds_to_r": false,
+      "best_for": "Foreigners who have completed the required time on an M visa, or who qualify directly via large investment or being the parent of a Colombian minor.",
+      "income_required": false,
+      "qualification_paths": [
+        "5 years continuously on any M visa (most applicants)",
+        "2 years on M Partner or M Parent",
+        "Direct via 650x SMMLV property investment",
+        "Direct as parent of a Colombian minor"
+      ],
+      "documents": [
+        "Passport (6+ months remaining)",
+        "Passport-style photo (4x5cm white background)",
+        "Proof of the qualifying M visa history",
+        "Cedula de extranjeria (current)",
+        "Updated supporting docs depending on the qualification path"
+      ],
+      "fees": {
+        "study_usd": 54,
+        "issuance_usd": 520
+      },
+      "processing_time": "10 to 30 business days",
+      "after_approval": {
+        "register_within_days": 15,
+        "cedula_required": true,
+        "cedula_cost_cop_range": [220000, 235000]
+      },
+      "path_to_citizenship": "After 5 years on R, eligible to apply for Colombian citizenship. Spouses and parents of Colombians + Latin American/Caribbean and Spanish nationals qualify after 2 years on R under reciprocity treaties.",
+      "url": "/r-resident/"
+    }
+  }
+}

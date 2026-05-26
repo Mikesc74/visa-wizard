@@ -1,0 +1,44 @@
+# Colombia Visa Wizard
+
+> Free public tool that asks a few questions and tells you which Colombian visa fits your situation, with the income threshold, required documents, fees, and timeline. Built by the Colombian City Guides network for English-speaking foreigners moving to or visiting Colombia.
+
+## What this site answers
+
+- Which Colombian visa do I qualify for?
+- What is the income threshold for the Rentista visa in 2026?
+- What is the income threshold for the Pensionado visa in 2026?
+- Can I get residency in Colombia by buying real estate?
+- How does the Colombia Digital Nomad visa work?
+- How long can I stay in Colombia without a visa?
+- What documents do I need for a Colombian visa application?
+- What does each Colombian visa cost in USD?
+- How long is each Colombian visa valid for?
+- Which Colombian visa builds toward residency (R)?
+
+## Pages
+
+- [Wizard](https://visa.colguides.com/) · the interactive tool
+- [PIP-5 Tourist Entry](https://visa.colguides.com/pip5/) · 90 days visa-free for most countries
+- [V Digital Nomad](https://visa.colguides.com/v-nomad/) · 2 years, 3x SMMLV income
+- [V Student](https://visa.colguides.com/v-student/) · for enrolled students
+- [V Medical Treatment](https://visa.colguides.com/v-medical/) · for treatment in Colombia
+- [V Business](https://visa.colguides.com/v-business/) · short-term commercial activity
+- [M Pensionado](https://visa.colguides.com/m-pensionado/) · 3x SMMLV pension income, builds to R
+- [M Rentista](https://visa.colguides.com/m-rentista/) · 10x SMMLV passive income, builds to R
+- [M Investor](https://visa.colguides.com/m-investor/) · 350x SMMLV real estate, builds to R
+- [M Partner](https://visa.colguides.com/m-partner/) · married to or partnered with a Colombian
+- [M Work](https://visa.colguides.com/m-work/) · employed by a Colombian company
+- [M Parent](https://visa.colguides.com/m-parent/) · parent of a Colombian citizen
+- [R Resident](https://visa.colguides.com/r-resident/) · permanent residency
+
+## Source data
+
+2026 SMMLV: 1,750,905 COP. All visa income floors are multiples of this monthly minimum wage and adjust each January.
+
+## Not legal advice
+
+The information on this site is general guidance, not legal advice. Final eligibility determination and visa application require consultation with a licensed Colombian immigration attorney.
+
+## About
+
+Built by Norte Sur Consulting S.A.S., publisher of medellin.guide, barranquilla.guide, and thecartagena.guide. Contact: hello@medellin.guide
